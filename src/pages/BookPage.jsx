@@ -21,9 +21,6 @@ export default function BookPage() {
           I come to you: your home, your building&apos;s gym, or your office
           in Jersey City &amp; Hoboken.
         </p>
-        <p className="mt-1.5 text-sm text-gray-300 sm:text-base">
-          Not a trainer-matching service. You train with me, every session.
-        </p>
         <p className="mt-1.5 text-xs text-gray-400 sm:text-sm">
           ⭐ 5-star rated on Google · 90-day results guarantee
         </p>
