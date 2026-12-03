@@ -393,7 +393,7 @@ export default function LeadForm({ formSource, showMessage = false }) {
           {submitting ? "Submitting..." : "Book My Free Session"}
         </button>
         <p className="mt-1.5 text-center text-xs text-gray-500">
-          I&apos;ll reach out today to schedule your free session.
+          Next, you&apos;ll pick a time for a quick intro call.
         </p>
       </div>
 
