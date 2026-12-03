@@ -167,7 +167,7 @@ export default function ThankYouPage() {
         </h1>
         <p className="mt-4 text-base text-gray-300 sm:text-lg">
           Let&apos;s get your free session on the calendar. Pick a time below
-          for a quick 10-minute intro call. We&apos;ll go over your goals and
+          for a quick intro call. We&apos;ll go over your goals and
           lock in your free first session.
         </p>
 
