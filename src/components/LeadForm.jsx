@@ -376,7 +376,7 @@ export default function LeadForm({ formSource, showMessage = false }) {
             htmlFor={`${idPrefix}-ok-to-text`}
             className="text-sm text-gray-300"
           >
-            OK to text me about my consult
+            OK to text me about my free session
           </label>
           <p className="mt-0.5 text-xs text-gray-500">
             Msg &amp; data rates may apply. Reply STOP to opt out.
@@ -390,10 +390,10 @@ export default function LeadForm({ formSource, showMessage = false }) {
           disabled={submitting}
           className="min-h-11 w-full rounded-md bg-seafoam px-6 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-seafoam-dark disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {submitting ? "Submitting..." : "Book My Free Consult"}
+          {submitting ? "Submitting..." : "Book My Free Session"}
         </button>
         <p className="mt-1.5 text-center text-xs text-gray-500">
-          I&apos;ll reach out within 24 hours.
+          I&apos;ll reach out today to schedule your free session.
         </p>
       </div>
 

@@ -33,7 +33,7 @@ export default function PrivacyPage() {
               Through our forms: name, phone number, email address, fitness
               goal, and zip code.
             </li>
-            <li>Through Calendly: booking information for scheduling consults.</li>
+            <li>Through Calendly: booking information for scheduling calls and sessions.</li>
             <li>
               Cookies and advertising tags, including Meta Pixel and Google Ads
               tags.
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
             How we use your information
           </h2>
           <p className="mt-4 text-base text-gray-300">
-            We use this information to respond to inquiries, schedule consults,
+            We use this information to respond to inquiries, schedule calls and sessions,
             provide training services, and measure and improve advertising.
           </p>
         </section>

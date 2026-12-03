@@ -5,7 +5,7 @@ import LeadForm from "../components/LeadForm.jsx";
 
 export default function BookPage() {
   useEffect(() => {
-    document.title = "Book Your Free Consult | Jeremy Galloway Fitness";
+    document.title = "Free First Session | Jeremy Galloway Fitness";
   }, []);
 
   return (
@@ -14,12 +14,15 @@ export default function BookPage() {
 
       <main className="mx-auto max-w-lg px-6 pb-16 pt-4 sm:pt-8">
         <h1 className="text-2xl font-bold leading-tight tracking-tight text-white sm:text-4xl">
-          Training that{" "}
-          <span className="text-seafoam">comes to you.</span>
+          Your first session is{" "}
+          <span className="text-seafoam">free.</span>
         </h1>
         <p className="mt-2 text-sm text-gray-300 sm:text-lg">
-          Your home, your building&apos;s gym, or your office. Book your free
-          consult.
+          I come to you: your home, your building&apos;s gym, or your office
+          in Jersey City &amp; Hoboken.
+        </p>
+        <p className="mt-1.5 text-sm text-gray-300 sm:text-base">
+          Not a trainer-matching service. You train with me, every session.
         </p>
         <p className="mt-1.5 text-xs text-gray-400 sm:text-sm">
           ⭐ 5-star rated on Google · 90-day results guarantee

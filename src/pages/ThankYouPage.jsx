@@ -166,8 +166,9 @@ export default function ThankYouPage() {
           {firstName ? `Got it, ${firstName}!` : "Got it!"}
         </h1>
         <p className="mt-4 text-base text-gray-300 sm:text-lg">
-          I&apos;ll reach out within 24 hours. Want to lock in a time now? Pick
-          one below.
+          Let&apos;s get your free session on the calendar. Pick a time below
+          for a quick 10-minute intro call. We&apos;ll go over your goals and
+          lock in your free first session.
         </p>
 
         {booked && (

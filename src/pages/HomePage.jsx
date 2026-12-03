@@ -108,7 +108,7 @@ function Hero() {
             href="#contact"
             className="mt-7 inline-block rounded-md bg-seafoam px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-seafoam-dark sm:mt-8"
           >
-            Book a Free Consult
+            Book Your Free Session
           </a>
         </div>
         <div className="flex justify-center md:justify-end">
@@ -292,7 +292,7 @@ function Contact() {
           Contact
         </h2>
         <p className="mt-3 text-center text-gray-300">
-          Send a message to book your free consult.
+          Your first session is free. Send a message to book it.
         </p>
 
         <div className="mt-8">
