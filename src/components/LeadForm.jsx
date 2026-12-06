@@ -60,7 +60,7 @@ function getFirstName(fullName) {
   return trimmed.split(/\s+/)[0];
 }
 
-function validate(form) {
+function validate(form, compact = false) {
   const errors = {};
 
   if (!form.name.trim()) {
@@ -80,12 +80,14 @@ function validate(form) {
     errors.email = "Enter a valid email address.";
   }
 
-  if (!form.goal) {
+  if (!compact && !form.goal) {
     errors.goal = "Please select your main goal.";
   }
 
   const zipDigits = digitsOnly(form.zip);
-  if (!zipDigits) {
+  if (compact) {
+    // goal and zip are asked on the call
+  } else if (!zipDigits) {
     errors.zip = "Please enter your zip code.";
   } else if (zipDigits.length !== 5) {
     errors.zip = "Enter a 5-digit zip code.";
@@ -94,7 +96,11 @@ function validate(form) {
   return errors;
 }
 
-export default function LeadForm({ formSource, showMessage = false }) {
+export default function LeadForm({
+  formSource,
+  showMessage = false,
+  compact = false,
+}) {
   const navigate = useNavigate();
   const idPrefix = formSource || "lead";
   const phoneInputId = `${idPrefix}-phone`;
@@ -165,7 +171,7 @@ export default function LeadForm({ formSource, showMessage = false }) {
     e.preventDefault();
     setSubmitError("");
 
-    const nextErrors = validate(form);
+    const nextErrors = validate(form, compact);
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) {
       return;
@@ -300,6 +306,8 @@ export default function LeadForm({ formSource, showMessage = false }) {
         )}
       </div>
 
+      {!compact && (
+        <>
       <div>
         <label htmlFor={`${idPrefix}-goal`} className={labelClass}>
           Main goal
@@ -345,6 +353,9 @@ export default function LeadForm({ formSource, showMessage = false }) {
           <p className="mt-1 text-xs text-red-400">{errors.zip}</p>
         )}
       </div>
+
+        </>
+      )}
 
       {showMessage && (
         <div>
@@ -393,7 +404,9 @@ export default function LeadForm({ formSource, showMessage = false }) {
           {submitting ? "Submitting..." : "Book My Free Session"}
         </button>
         <p className="mt-1.5 text-center text-xs text-gray-500">
-          Next, you&apos;ll pick a time for a quick intro call.
+          {compact
+            ? "Quick call → free session at your place → decide if it's a fit. No pressure."
+            : "Next, you'll pick a time for a quick intro call."}
         </p>
       </div>
 

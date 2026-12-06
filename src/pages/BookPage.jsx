@@ -26,7 +26,7 @@ export default function BookPage() {
         </p>
 
         <div className="mt-4">
-          <LeadForm formSource="book" />
+          <LeadForm formSource="book" compact />
         </div>
 
         <p className="mt-4 text-center text-xs text-gray-500">
