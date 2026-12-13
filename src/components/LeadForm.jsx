@@ -122,7 +122,6 @@ export default function LeadForm({
     goal: "",
     zip: "",
     message: "",
-    okToText: false,
     honeypot: "",
   });
   const [errors, setErrors] = useState({});
@@ -196,7 +195,7 @@ export default function LeadForm({
       goal: form.goal,
       zip: digitsOnly(form.zip),
       message: showMessage ? form.message.trim() : "",
-      textOk: form.okToText,
+      textOk: true, // consent given by submitting (see fine print above button)
       honeypot: form.honeypot,
       formSource: formSource || "",
       utm_source: utm.utm_source,
@@ -373,27 +372,11 @@ export default function LeadForm({
         </div>
       )}
 
-      <div className="flex items-start gap-2.5">
-        <input
-          id={`${idPrefix}-ok-to-text`}
-          name="okToText"
-          type="checkbox"
-          checked={form.okToText}
-          onChange={updateField("okToText")}
-          className="mt-0.5 h-4 w-4 shrink-0 appearance-none rounded border border-white/15 bg-ink checked:border-seafoam checked:bg-seafoam checked:bg-[url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27 fill=%27none%27 stroke=%27%230a0c0b%27 stroke-width=%272.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M3.5 8.5 6.5 11.5 12.5 4.5%27/%3E%3C/svg%3E')] checked:bg-[length:12px_12px] checked:bg-center checked:bg-no-repeat focus:outline-none focus:ring-1 focus:ring-seafoam"
-        />
-        <div>
-          <label
-            htmlFor={`${idPrefix}-ok-to-text`}
-            className="text-sm text-gray-300"
-          >
-            OK to text me about my free session
-          </label>
-          <p className="mt-0.5 text-xs text-gray-500">
-            Msg &amp; data rates may apply. Reply STOP to opt out.
-          </p>
-        </div>
-      </div>
+      <p className="text-xs leading-relaxed text-gray-500">
+        By submitting, you agree Jeremy Galloway Fitness may contact you by
+        call, text, or email about your request. Msg &amp; data rates may
+        apply. Reply STOP to opt out.
+      </p>
 
       <div className="pt-0.5">
         <button
